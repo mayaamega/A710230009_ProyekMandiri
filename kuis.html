@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Kuis Virtual Lab ASJ</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+
+    body{
+      background:#f1f5f9;
+      font-family:Arial, sans-serif;
+    }
+
+    .navbar{
+      background:#1e3a8a;
+    }
+
+    .navbar-brand{
+      color:white !important;
+      font-weight:bold;
+    }
+
+    .header{
+      background:linear-gradient(to right,#1e3a8a,#2563eb);
+      color:white;
+      padding:40px;
+      border-radius:20px;
+      margin-top:30px;
+      text-align:center;
+    }
+
+    .quiz-box{
+      background:white;
+      padding:30px;
+      border-radius:20px;
+      margin-top:30px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .question{
+      margin-top:25px;
+    }
+
+    .btn-custom{
+      border-radius:10px;
+    }
+
+  </style>
+
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg">
+
+    <div class="container">
+
+      <a class="navbar-brand" href="#">
+        Virtual Lab ASJ
+      </a>
+
+    </div>
+
+  </nav>
+
+  <div class="container">
+
+    <!-- Header -->
+    <div class="header">
+
+      <h1>Kuis Pembelajaran ASJ</h1>
+
+      <p>
+        Administrasi Sistem Jaringan Kelas XI TJKT
+      </p>
+
+    </div>
+
+    <!-- Kuis -->
+    <div class="quiz-box">
+
+      <h3>Pilihan Ganda</h3>
+
+      <form id="quizForm">
+
+        <!-- SOAL 1 -->
+        <div class="question">
+          <p>1. Kepanjangan dari IP adalah...</p>
+
+          <input type="radio" name="q1" value="a"> A. Internet Protocol<br>
+          <input type="radio" name="q1" value="b"> B. Internal Program<br>
+          <input type="radio" name="q1" value="c"> C. Internet Process<br>
+          <input type="radio" name="q1" value="d"> D. Internal Protocol
+        </div>
+
+        <!-- SOAL 2 -->
+        <div class="question">
+          <p>2. Perangkat untuk menghubungkan jaringan adalah...</p>
+
+          <input type="radio" name="q2" value="a"> A. Keyboard<br>
+          <input type="radio" name="q2" value="b"> B. Router<br>
+          <input type="radio" name="q2" value="c"> C. Printer<br>
+          <input type="radio" name="q2" value="d"> D. Scanner
+        </div>
+
+        <!-- SOAL 3 -->
+        <div class="question">
+          <p>3. DHCP berfungsi untuk...</p>
+
+          <input type="radio" name="q3" value="a"> A. Memberikan IP otomatis<br>
+          <input type="radio" name="q3" value="b"> B. Menghapus jaringan<br>
+          <input type="radio" name="q3" value="c"> C. Memutus koneksi<br>
+          <input type="radio" name="q3" value="d"> D. Membuat virus
+        </div>
+
+        <!-- SOAL 4 -->
+        <div class="question">
+          <p>4. Topologi yang menggunakan switch pusat adalah...</p>
+
+          <input type="radio" name="q4" value="a"> A. Bus<br>
+          <input type="radio" name="q4" value="b"> B. Ring<br>
+          <input type="radio" name="q4" value="c"> C. Star<br>
+          <input type="radio" name="q4" value="d"> D. Mesh
+        </div>
+
+        <!-- SOAL 5 -->
+        <div class="question">
+          <p>5. DNS digunakan untuk...</p>
+
+          <input type="radio" name="q5" value="a"> A. Mematikan komputer<br>
+          <input type="radio" name="q5" value="b"> B. Mengubah domain menjadi IP<br>
+          <input type="radio" name="q5" value="c"> C. Menghapus file<br>
+          <input type="radio" name="q5" value="d"> D. Membuat gambar
+        </div>
+
+        <!-- SOAL 6 -->
+        <div class="question">
+          <p>6. Firewall digunakan untuk...</p>
+
+          <input type="radio" name="q6" value="a"> A. Bermain game<br>
+          <input type="radio" name="q6" value="b"> B. Menonton video<br>
+          <input type="radio" name="q6" value="c"> C. Keamanan jaringan<br>
+          <input type="radio" name="q6" value="d"> D. Mengedit gambar
+        </div>
+
+        <!-- SOAL 7 -->
+        <div class="question">
+          <p>7. Web server digunakan untuk...</p>
+
+          <input type="radio" name="q7" value="a"> A. Menampilkan website<br>
+          <input type="radio" name="q7" value="b"> B. Memasak<br>
+          <input type="radio" name="q7" value="c"> C. Menggambar<br>
+          <input type="radio" name="q7" value="d"> D. Bermain musik
+        </div>
+
+        <!-- SOAL 8 -->
+        <div class="question">
+          <p>8. File server digunakan untuk...</p>
+
+          <input type="radio" name="q8" value="a"> A. Bermain game<br>
+          <input type="radio" name="q8" value="b"> B. Penyimpanan file<br>
+          <input type="radio" name="q8" value="c"> C. Menghapus jaringan<br>
+          <input type="radio" name="q8" value="d"> D. Mengedit video
+        </div>
+
+        <!-- SOAL 9 -->
+        <div class="question">
+          <p>9. Routing dilakukan oleh...</p>
+
+          <input type="radio" name="q9" value="a"> A. Mouse<br>
+          <input type="radio" name="q9" value="b"> B. Speaker<br>
+          <input type="radio" name="q9" value="c"> C. Router<br>
+          <input type="radio" name="q9" value="d"> D. Kamera
+        </div>
+
+        <!-- SOAL 10 -->
+        <div class="question">
+          <p>10. Subnet mask digunakan untuk...</p>
+
+          <input type="radio" name="q10" value="a"> A. Menentukan jaringan<br>
+          <input type="radio" name="q10" value="b"> B. Bermain game<br>
+          <input type="radio" name="q10" value="c"> C. Mengetik<br>
+          <input type="radio" name="q10" value="d"> D. Menggambar
+        </div>
+
+        <!-- SOAL 11 -->
+        <div class="question">
+          <p>11. IP Address versi terbaru adalah...</p>
+
+          <input type="radio" name="q11" value="a"> A. IPv2<br>
+          <input type="radio" name="q11" value="b"> B. IPv4<br>
+          <input type="radio" name="q11" value="c"> C. IPv6<br>
+          <input type="radio" name="q11" value="d"> D. IPv8
+        </div>
+
+        <!-- SOAL 12 -->
+        <div class="question">
+          <p>12. Kabel jaringan yang umum digunakan adalah...</p>
+
+          <input type="radio" name="q12" value="a"> A. HDMI<br>
+          <input type="radio" name="q12" value="b"> B. UTP<br>
+          <input type="radio" name="q12" value="c"> C. VGA<br>
+          <input type="radio" name="q12" value="d"> D. USB
+        </div>
+
+        <!-- SOAL 13 -->
+        <div class="question">
+          <p>13. Topologi Ring berbentuk...</p>
+
+          <input type="radio" name="q13" value="a"> A. Lingkaran<br>
+          <input type="radio" name="q13" value="b"> B. Bintang<br>
+          <input type="radio" name="q13" value="c"> C. Persegi<br>
+          <input type="radio" name="q13" value="d"> D. Segitiga
+        </div>
+
+        <!-- SOAL 14 -->
+        <div class="question">
+          <p>14. Perintah untuk menguji koneksi adalah...</p>
+
+          <input type="radio" name="q14" value="a"> A. copy<br>
+          <input type="radio" name="q14" value="b"> B. ping<br>
+          <input type="radio" name="q14" value="c"> C. delete<br>
+          <input type="radio" name="q14" value="d"> D. shutdown
+        </div>
+
+        <!-- SOAL 15 -->
+        <div class="question">
+          <p>15. Jaringan komputer adalah...</p>
+
+          <input type="radio" name="q15" value="a"> A. Kumpulan perangkat terhubung<br>
+          <input type="radio" name="q15" value="b"> B. Alat musik<br>
+          <input type="radio" name="q15" value="c"> C. Mesin cetak<br>
+          <input type="radio" name="q15" value="d"> D. Program gambar
+        </div>
+
+        <!-- ESSAY -->
+        <div class="mt-5">
+
+          <h3>Soal Essay</h3>
+
+          <div class="question">
+            <p>1. Jelaskan pengertian IP Address!</p>
+            <textarea class="form-control" rows="3"></textarea>
+          </div>
+
+          <div class="question">
+            <p>2. Jelaskan fungsi DHCP Server!</p>
+            <textarea class="form-control" rows="3"></textarea>
+          </div>
+
+          <div class="question">
+            <p>3. Apa fungsi firewall pada jaringan?</p>
+            <textarea class="form-control" rows="3"></textarea>
+          </div>
+
+          <div class="question">
+            <p>4. Jelaskan pengertian routing!</p>
+            <textarea class="form-control" rows="3"></textarea>
+          </div>
+
+          <div class="question">
+            <p>5. Sebutkan jenis topologi jaringan!</p>
+            <textarea class="form-control" rows="3"></textarea>
+          </div>
+
+        </div>
+
+        <!-- BUTTON -->
+        <button type="button"
+        class="btn btn-primary btn-custom mt-5"
+        onclick="cekNilai()">
+
+          Submit Jawaban
+
+        </button>
+
+      </form>
+
+      <!-- HASIL -->
+      <div class="mt-4">
+
+        <h4 id="hasil"></h4>
+
+      </div>
+
+    </div>
+
+  </div>
+
+<script>
+
+  function cekNilai(){
+
+    // AMBIL NAMA SISWA DARI LOGIN
+    let nama =
+    localStorage.getItem("namaSiswa");
+
+    // JAWABAN BENAR
+    let jawabanBenar = {
+      q1:"a",
+      q2:"b",
+      q3:"a",
+      q4:"c",
+      q5:"b",
+      q6:"c",
+      q7:"a",
+      q8:"b",
+      q9:"c",
+      q10:"a",
+      q11:"c",
+      q12:"b",
+      q13:"a",
+      q14:"b",
+      q15:"a"
+    };
+
+    let nilai = 0;
+
+    // CEK JAWABAN
+    for(let key in jawabanBenar){
+
+      let jawaban =
+      document.querySelector(`input[name="${key}"]:checked`);
+
+      if(
+        jawaban &&
+        jawaban.value === jawabanBenar[key]
+      ){
+
+        nilai += 100 / 15;
+
+      }
+
+    }
+
+    // BULATKAN NILAI
+    nilai = Math.round(nilai);
+
+    // STATUS
+    let status = "";
+
+    if(nilai >= 75){
+
+      status = "Lulus";
+
+    }
+
+    else{
+
+      status = "Remedial";
+
+    }
+
+    // SIMPAN KE LOCAL STORAGE
+    localStorage.setItem("nilaiSiswa", nilai);
+
+    localStorage.setItem("statusSiswa", status);
+
+    localStorage.setItem("namaSiswa", nama);
+
+    // TAMPILKAN HASIL
+    document.getElementById("hasil").innerHTML =
+
+    `
+    <div class="alert alert-success mt-4">
+
+      <h5>
+        Nama : ${nama}
+      </h5>
+
+      <h5>
+        Nilai : ${nilai}
+      </h5>
+
+      <h5>
+        Status : ${status}
+      </h5>
+
+    </div>
+    `;
+
+  }
+
+</script>

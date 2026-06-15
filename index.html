@@ -1,0 +1,407 @@
+<!-- ========================= -->
+<!-- FILE : index.html -->
+<!-- HOMEPAGE VIRTUAL LAB -->
+<!-- ========================= -->
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport"
+  content="width=device-width, initial-scale=1.0">
+
+  <title>Virtual Lab ASJ</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+  rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <style>
+
+    body{
+      background:#f1f5f9;
+      font-family:Arial, sans-serif;
+    }
+
+    /* NAVBAR */
+    .navbar{
+      background:#1e3a8a;
+    }
+
+    .navbar-brand{
+      color:white !important;
+      font-weight:bold;
+      font-size:24px;
+    }
+
+    /* HERO */
+    .hero{
+      background:linear-gradient(to right,#2563eb,#7c3aed);
+      color:white;
+      padding:80px 30px;
+      border-radius:25px;
+      margin-top:40px;
+      text-align:center;
+      box-shadow:0 10px 30px rgba(0,0,0,0.2);
+    }
+
+    .hero h1{
+      font-size:50px;
+      font-weight:bold;
+    }
+
+    .hero p{
+      margin-top:20px;
+      font-size:18px;
+    }
+
+    /* LOGIN BOX */
+    .login-box-home{
+      background:rgba(255,255,255,0.15);
+      padding:30px;
+      border-radius:20px;
+      margin-top:40px;
+      backdrop-filter:blur(10px);
+    }
+
+    /* MENU LOGIN */
+    .menu-login{
+      display:flex;
+      justify-content:center;
+      gap:20px;
+      flex-wrap:wrap;
+      margin-top:20px;
+    }
+
+    /* BUTTON */
+    .menu-btn{
+      width:220px;
+      background:white;
+      color:#1e3a8a;
+      text-decoration:none;
+      text-align:center;
+      padding:18px;
+      border-radius:15px;
+      font-weight:bold;
+      transition:0.3s;
+      font-size:18px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .menu-btn:hover{
+      background:#dbeafe;
+      transform:translateY(-5px);
+      color:#1e3a8a;
+    }
+
+    .menu-btn i{
+      font-size:35px;
+      margin-bottom:10px;
+      display:block;
+    }
+
+    /* SECTION */
+    .section-title{
+      text-align:center;
+      margin-top:70px;
+      margin-bottom:40px;
+      color:#1e3a8a;
+      font-weight:bold;
+    }
+
+    /* CARD */
+    .card-custom{
+      border:none;
+      border-radius:20px;
+      padding:30px;
+      text-align:center;
+      transition:0.3s;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+      background:white;
+      height:100%;
+    }
+
+    .card-custom:hover{
+      transform:translateY(-10px);
+      box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    .icon{
+      font-size:60px;
+      color:#1e3a8a;
+    }
+
+    /* IMAGE */
+    .img-network{
+      width:100%;
+      border-radius:20px;
+      margin-top:20px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    /* FOOTER */
+    .footer{
+      background:#1e3a8a;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:70px;
+    }
+
+  </style>
+
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg">
+
+    <div class="container">
+
+      <a class="navbar-brand" href="#">
+        Virtual Lab ASJ
+      </a>
+
+    </div>
+
+  </nav>
+
+  <div class="container">
+
+    <!-- HERO -->
+    <div class="hero">
+
+      <h1>
+        Belajar ASJ Jadi Lebih Seru 🚀
+      </h1>
+
+      <p>
+
+        Virtual Lab Administrasi Sistem Jaringan
+        membantu siswa belajar konfigurasi jaringan,
+        simulasi server, video tutorial,
+        dan latihan kuis interaktif.
+
+      </p>
+
+      <!-- LOGIN BOX -->
+      <div class="login-box-home">
+
+        <h3>
+          Pilih Login
+        </h3>
+
+        <!-- MENU LOGIN -->
+        <div class="menu-login">
+
+          <!-- LOGIN SISWA -->
+          <a href="login_siswa.html"
+          class="menu-btn">
+
+            <i class="bi bi-person-fill"></i>
+
+            Login Siswa
+
+          </a>
+
+          <!-- LOGIN GURU -->
+          <a href="login_guru.html"
+          class="menu-btn">
+
+            <i class="bi bi-person-badge-fill"></i>
+
+            Login Guru
+
+          </a>
+</div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- GAMBAR -->
+    <section class="mt-5">
+
+      <div class="card-custom">
+
+        <h2 class="section-title">
+        Administrasi Sistem Jaringan
+        </h2>
+
+        <img
+        src="https://cdn.pixabay.com/photo/2016/11/19/14/00/code-1839406_1280.jpg"
+        class="img-network"
+        alt="Administrasi Sistem Jaringan">
+
+        <p class="mt-4">
+
+          Administrasi Sistem Jaringan memungkinkan perangkat saling terhubung
+          untuk berbagi data, informasi,
+          dan layanan komunikasi digital.
+
+        </p>
+
+      </div>
+
+    </section>
+
+    <!-- FITUR -->
+    <h2 class="section-title">
+      Fitur Virtual Lab
+    </h2>
+
+    <div class="row g-4">
+
+      <!-- MATERI -->
+      <div class="col-md-4">
+
+        <div class="card-custom">
+
+          <i class="bi bi-book-fill icon"></i>
+
+          <h4 class="mt-3">
+            Materi Pembelajaran
+          </h4>
+
+          <p>
+
+            Materi Administrasi Sistem Jaringan lengkap
+            dan mudah dipahami siswa.
+
+          </p>
+
+        </div>
+
+      </div>
+
+      <!-- SIMULASI -->
+      <div class="col-md-4">
+
+        <div class="card-custom">
+
+          <i class="bi bi-pc-display-horizontal icon"></i>
+
+          <h4 class="mt-3">
+            Simulasi Virtual Lab
+          </h4>
+
+          <p>
+
+            Simulasi jaringan komputer interaktif
+            seperti Cisco Packet Tracer.
+
+          </p>
+
+        </div>
+
+      </div>
+
+      <!-- VIDEO -->
+      <div class="col-md-4">
+
+        <div class="card-custom">
+
+          <i class="bi bi-play-circle-fill icon"></i>
+
+          <h4 class="mt-3">
+            Video Tutorial
+          </h4>
+
+          <p>
+
+            Video praktik jaringan komputer
+            untuk membantu proses pembelajaran.
+
+          </p>
+
+        </div>
+
+      </div>
+
+      <!-- KUIS -->
+      <div class="col-md-4">
+
+        <div class="card-custom">
+
+          <i class="bi bi-patch-question-fill icon"></i>
+
+          <h4 class="mt-3">
+            Kuis dan Evaluasi
+          </h4>
+
+          <p>
+
+            Kuis pilihan ganda dan essay
+            untuk mengukur hasil belajar siswa.
+
+          </p>
+
+        </div>
+
+      </div>
+
+      <!-- HASIL -->
+      <div class="col-md-4">
+
+        <div class="card-custom">
+
+          <i class="bi bi-bar-chart-fill icon"></i>
+
+          <h4 class="mt-3">
+            Hasil Penilaian
+          </h4>
+
+          <p>
+
+            Menampilkan hasil kuis dan evaluasi
+            pembelajaran siswa secara otomatis.
+
+          </p>
+
+        </div>
+
+      </div>
+
+      <!-- PETUNJUK -->
+      <div class="col-md-4">
+
+        <div class="card-custom">
+
+          <i class="bi bi-info-circle-fill icon"></i>
+
+          <h4 class="mt-3">
+            Petunjuk Penggunaan
+          </h4>
+
+          <p>
+
+            Panduan penggunaan media Virtual Lab
+            bagi siswa dan guru.
+
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+
+    <p>
+      © 2026 Maya Mega Kartika
+    </p>
+
+  </div>
+
+</body>
+</html>

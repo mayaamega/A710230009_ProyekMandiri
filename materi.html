@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Materi Administrasi Sistem Jaringan</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icon -->
+  <link rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <style>
+
+    body{
+      background:#f1f5f9;
+      font-family:Arial, sans-serif;
+    }
+
+    .navbar{
+      background:#1e3a8a;
+    }
+
+    .navbar-brand{
+      color:white !important;
+      font-weight:bold;
+    }
+
+    .header{
+      background:linear-gradient(to right,#1e3a8a,#2563eb);
+      color:white;
+      padding:40px;
+      border-radius:20px;
+      margin-top:30px;
+      text-align:center;
+    }
+
+    .materi-card{
+      border:none;
+      border-radius:20px;
+      transition:0.3s;
+      cursor:pointer;
+    }
+
+    .materi-card:hover{
+      transform:translateY(-5px);
+      box-shadow:0 10px 20px rgba(0,0,0,0.2);
+    }
+
+    .icon{
+      font-size:50px;
+      color:#1e3a8a;
+    }
+
+    .btn-materi{
+      border-radius:10px;
+    }
+
+    .isi-box{
+      border-radius:20px;
+      line-height:1.8;
+    }
+
+  </style>
+
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+
+      <a class="navbar-brand" href="#">
+        Virtual Lab ASJ
+      </a>
+
+    </div>
+  </nav>
+
+  <div class="container">
+
+    <!-- Header -->
+    <div class="header">
+
+      <h1>Materi Administrasi Sistem Jaringan</h1>
+
+      <p>
+        Media Pembelajaran Virtual Lab Berbasis ADDIE
+      </p>
+
+    </div>
+
+    <!-- Daftar Materi -->
+    <div class="row mt-5 g-4">
+
+      <!-- Materi 1 -->
+      <div class="col-md-3">
+        <div class="card materi-card p-4 text-center">
+
+          <i class="bi bi-router icon"></i>
+
+          <h5 class="mt-3">
+            IP Address
+          </h5>
+
+          <button class="btn btn-primary mt-3 btn-materi"
+          onclick="showMateri('ip')">
+            Pelajari
+          </button>
+
+        </div>
+      </div>
+
+      <!-- Materi 2 -->
+      <div class="col-md-3">
+        <div class="card materi-card p-4 text-center">
+
+          <i class="bi bi-hdd-network icon"></i>
+
+          <h5 class="mt-3">
+            DHCP Server
+          </h5>
+
+          <button class="btn btn-primary mt-3 btn-materi"
+          onclick="showMateri('dhcp')">
+            Pelajari
+          </button>
+
+        </div>
+      </div>
+
+      <!-- Materi 3 -->
+      <div class="col-md-3">
+        <div class="card materi-card p-4 text-center">
+
+          <i class="bi bi-diagram-3 icon"></i>
+
+          <h5 class="mt-3">
+            Topologi
+          </h5>
+
+          <button class="btn btn-primary mt-3 btn-materi"
+          onclick="showMateri('topologi')">
+            Pelajari
+          </button>
+
+        </div>
+      </div>
+
+      <!-- Materi 4 -->
+      <div class="col-md-3">
+        <div class="card materi-card p-4 text-center">
+
+          <i class="bi bi-wifi icon"></i>
+
+          <h5 class="mt-3">
+            DNS Server
+          </h5>
+
+          <button class="btn btn-primary mt-3 btn-materi"
+          onclick="showMateri('dns')">
+            Pelajari
+          </button>
+
+        </div>
+      </div>
+
+      <!-- Materi 5 -->
+      <div class="col-md-3">
+        <div class="card materi-card p-4 text-center">
+
+          <i class="bi bi-shield-lock icon"></i>
+
+          <h5 class="mt-3">
+            Firewall
+          </h5>
+
+          <button class="btn btn-primary mt-3 btn-materi"
+          onclick="showMateri('firewall')">
+            Pelajari
+          </button>
+
+        </div>
+      </div>
+
+      <!-- Materi 6 -->
+      <div class="col-md-3">
+        <div class="card materi-card p-4 text-center">
+
+          <i class="bi bi-server icon"></i>
+
+          <h5 class="mt-3">
+            Web Server
+          </h5>
+
+          <button class="btn btn-primary mt-3 btn-materi"
+          onclick="showMateri('webserver')">
+            Pelajari
+          </button>
+
+        </div>
+      </div>
+
+      <!-- Materi 7 -->
+      <div class="col-md-3">
+        <div class="card materi-card p-4 text-center">
+
+          <i class="bi bi-folder2-open icon"></i>
+
+          <h5 class="mt-3">
+            File Server
+          </h5>
+
+          <button class="btn btn-primary mt-3 btn-materi"
+          onclick="showMateri('fileserver')">
+            Pelajari
+          </button>
+
+        </div>
+      </div>
+
+      <!-- Materi 8 -->
+      <div class="col-md-3">
+        <div class="card materi-card p-4 text-center">
+
+          <i class="bi bi-globe icon"></i>
+
+          <h5 class="mt-3">
+            Routing
+          </h5>
+
+          <button class="btn btn-primary mt-3 btn-materi"
+          onclick="showMateri('routing')">
+            Pelajari
+          </button>
+
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Isi Materi -->
+    <div class="card mt-5 p-4 shadow isi-box mb-5">
+
+      <h2 id="judulMateri">
+        Pilih Materi Pembelajaran
+      </h2>
+
+      <div id="isiMateri">
+        Materi akan tampil di sini.
+      </div>
+
+    </div>
+
+  </div>
+
+ <script>
+
+function showMateri(materi){
+
+  let judul = document.getElementById("judulMateri");
+  let isi = document.getElementById("isiMateri");
+
+  // IP ADDRESS
+  if(materi === "ip"){
+
+    judul.innerHTML = "Konfigurasi IP Address";
+
+    isi.innerHTML = `
+
+    <h4>Pengertian IP Address</h4>
+
+    <p>
+    IP adalah singkatan dari Internet Protocol, atau dalam bahasa Indonesia berarti Protokol Internet.
+    Jadi, IP address atau internet protocol address adalah alamat protokol internet
+    yang mengidentifikasi segala perangkat yang terhubung ke jaringan.
+    </p>
+
+    <h4>Cara Kerja IP Address</h4>
+
+    <p>
+    Pertama, komputer terhubung ke router jaringan yang biasanya disediakan oleh ISP.
+    Kemudian router berkomunikasi dengan server tempat website disimpan.
+    </p>
+
+    <p>
+    Komputer, router, dan server memiliki IP address tertentu sehingga dapat saling
+    berkomunikasi dan bertukar data.
+    </p>
+
+    <h4>Daftar Pustaka</h4>
+
+    <a href="https://www.hostinger.com/id/tutorial/apa-itu-ip-address"
+    target="_blank">
+    Hostinger - Apa Itu IP Address
+    </a>
+
+    `;
+
+  }
+
+  // DHCP
+  else if(materi === "dhcp"){
+
+    judul.innerHTML = "DHCP Server";
+
+    isi.innerHTML = `
+
+    <h4>Pengertian DHCP</h4>
+
+    <p>
+    DHCP (Dynamic Host Configuration Protocol) adalah layanan jaringan
+    yang memberikan alamat IP secara otomatis kepada setiap perangkat.
+    </p>
+
+    <p>
+    DHCP memastikan perangkat dapat berkomunikasi dengan internet
+    tanpa konfigurasi manual.
+    </p>
+
+    <h4>Fungsi DHCP</h4>
+
+    <ul>
+      <li>Memberikan IP otomatis</li>
+      <li>Menghemat waktu administrator</li>
+      <li>Mengurangi konflik IP</li>
+    </ul>
+
+    <p>
+    DHCP juga mengirim informasi subnet mask, gateway, dan DNS server.
+    </p>
+
+    <h4>Daftar Pustaka</h4>
+
+    <a href="https://www.hostinger.com/id/tutorial/apa-itu-dhcp-server"
+    target="_blank">
+    Hostinger - Apa Itu DHCP Server
+    </a>
+
+    `;
+
+  }
+
+  // TOPOLOGI
+  else if(materi === "topologi"){
+
+    judul.innerHTML = "Topologi Jaringan";
+
+    isi.innerHTML = `
+
+    <h4>Pengertian Topologi Jaringan</h4>
+
+    <p>
+    Topologi jaringan adalah pengaturan fisik dan logis dari node
+    dan koneksi dalam jaringan komputer.
+    </p>
+
+    <p>
+    Topologi jaringan menggambarkan susunan jaringan dan lokasi arus lalu lintas data.
+    </p>
+
+    <p>
+    Dengan topologi yang baik, organisasi lebih mudah menemukan kesalahan
+    dan meningkatkan efisiensi transfer data.
+    </p>
+
+    <h4>Daftar Pustaka</h4>
+
+    <a href="https://www.sekawanmedia.co.id/blog/pengertian-topologi-jaringan/"
+    target="_blank">
+    Sekawan Media - Pengertian Topologi Jaringan
+    </a>
+
+    `;
+
+  }
+
+  // DNS
+  else if(materi === "dns"){
+
+    judul.innerHTML = "DNS Server";
+
+    isi.innerHTML = `
+
+    <h4>Pengertian DNS Server</h4>
+
+    <p>
+    DNS Server adalah sistem yang berfungsi untuk mengkonversi
+    nama domain menjadi alamat IP.
+    </p>
+
+    <p>
+    Browser akan meminta DNS untuk menemukan alamat IP dari domain
+    yang diakses pengguna.
+    </p>
+
+    <p>
+    DNS mempermudah pengguna karena cukup mengetik nama domain
+    tanpa harus menghafal alamat IP.
+    </p>
+
+    <h4>Daftar Pustaka</h4>
+
+    <a href="https://kliniktekno.com/dns-server-pengertian-konfigurasi-fungsinya-dan-cara-kerja/"
+    target="_blank">
+    Klinik Tekno - DNS Server
+    </a>
+
+    `;
+
+  }
+
+  // FIREWALL
+  else if(materi === "firewall"){
+
+    judul.innerHTML = "Firewall";
+
+    isi.innerHTML = `
+
+    <h4>Pengertian Firewall</h4>
+
+    <p>
+    Firewall adalah sistem keamanan jaringan komputer
+    yang melindungi dari virus, malware, spam,
+    dan serangan internet lainnya.
+    </p>
+
+    <p>
+    Firewall bertugas melakukan monitoring dan kontrol
+    akses masuk dan keluar jaringan.
+    </p>
+
+    <p>
+    Firewall sangat penting untuk menjaga keamanan lalu lintas jaringan.
+    </p>
+
+    <h4>Daftar Pustaka</h4>
+
+    <a href="https://kliniktekno.com/dns-server-pengertian-konfigurasi-fungsinya-dan-cara-kerja/"
+    target="_blank">
+    Klinik Tekno - Firewall
+    </a>
+
+    `;
+
+  }
+
+  // WEB SERVER
+  else if(materi === "webserver"){
+
+    judul.innerHTML = "Web Server";
+
+    isi.innerHTML = `
+
+    <h4>Pengertian Web Server</h4>
+
+    <p>
+    Web server adalah perangkat lunak yang melayani permintaan
+    dari client melalui protokol HTTP atau HTTPS.
+    </p>
+
+    <p>
+    Web server berfungsi sebagai jembatan antara pengguna
+    dan data website.
+    </p>
+
+    <p>
+    Teknologi ini merupakan tulang punggung sistem internet modern.
+    </p>
+
+    <h4>Daftar Pustaka</h4>
+
+    <a href="https://blog.dewaweb.com/apa-itu-web-server/"
+    target="_blank">
+    Dewaweb - Apa Itu Web Server
+    </a>
+
+    `;
+
+  }
+
+  // FILE SERVER
+  else if(materi === "fileserver"){
+
+    judul.innerHTML = "File Server";
+
+    isi.innerHTML = `
+
+    <h4>Pengertian File Server</h4>
+
+    <p>
+    File server adalah perangkat keras yang berfungsi
+    menyimpan dan mengelola file dalam jaringan.
+    </p>
+
+    <p>
+    File server memungkinkan pengguna menyimpan
+    dan mengakses file secara bersama-sama.
+    </p>
+
+    <p>
+    Sistem ini membantu meningkatkan efisiensi,
+    keamanan, dan kolaborasi pengguna.
+    </p>
+
+    <h4>Daftar Pustaka</h4>
+
+    <a href="https://blog.dewaweb.com/apa-itu-web-server/"
+    target="_blank">
+    Dewaweb - File Server
+    </a>
+
+    `;
+
+  }
+
+  // ROUTING
+  else if(materi === "routing"){
+
+    judul.innerHTML = "Routing Jaringan";
+
+    isi.innerHTML = `
+
+    <h4>Pengertian Routing</h4>
+
+    <p>
+    Routing adalah proses meneruskan paket data
+    dari satu jaringan ke jaringan lainnya.
+    </p>
+
+    <p>
+    Perangkat yang melakukan routing disebut router.
+    </p>
+
+    <p>
+    Router menentukan jalur terbaik agar data
+    sampai ke tujuan dengan efisien.
+    </p>
+
+    <h4>Jenis Routing</h4>
+
+    <ul>
+      <li>Static Routing</li>
+      <li>Dynamic Routing</li>
+    </ul>
+
+    <h4>Daftar Pustaka</h4>
+
+    <a href="http://codepolitan.com/blog/apa-itu-routing-pengertian-jenis-dan-cara-kerjanya-dalam-jaringan/"
+    target="_blank">
+    Codepolitan - Routing Jaringan
+    </a>
+
+    `;
+
+  }
+
+}
+
+</script>
